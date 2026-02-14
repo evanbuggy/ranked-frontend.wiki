@@ -1,0 +1,1 @@
+Before contributing, you should know basic git practices to save ourselves the headache. Practice pull requests, make new developments in a separate branch, that sort of thing. Create detailed pull requests and use Issues for bug reports. This page will be updated if we start doing things with GitHub Actions or workflows.
