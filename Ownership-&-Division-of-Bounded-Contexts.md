@@ -6,16 +6,16 @@
 ### 2. Event Group Management
 **Owner:** name, id
 **Dependencies:** 
-- Start Gg integration - Start Gg event URL is provided, receives structured tournament data (Players, matches, event date, etc.)
-- Player Rankings - Player Rankings provides calculated Elo scores, head to head information and Events the players have attended.
+- Start Gg integration - Start Gg event URL is provided, Start Gg integration fills out appropriate database tables for reading.
+- Player Rankings - Requests player info. Player Rankings then returns player Elos, players who have attended a given event in a given event group (ordered by Elo) or a list of players in a given event group (ordered by Elo).
 - User Authentication - Needs to ensure authenticated users can only access allocated resources (eg, private event groups)
 ### 3. Start Gg Integration
 **Owner:** name, id
 **Dependencies:**
-- Event Group Management - Recieves event URL, returns structured event data
+- Event Group Management - Receives event URL from Event Group Management, writes data to database (Player info, event info, etc.)
+- Player Rankings - Request recalculations of Elo.
 ### 4. Player Rankings
 **Owner:** name, id
 **Dependencies:**
-- Event Group Management - Triggered to handle added player data when triggered by Event Group Management 
-- Start Gg Integration - Player info is fetched from Start Gg Integration
+- Start Gg Integration - listens for an event from Start Gg Integration (EventImported), Elo for involved players is then recalculated.
 
