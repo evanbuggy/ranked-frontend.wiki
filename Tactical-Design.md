@@ -2,7 +2,7 @@
 
 ### 1. User Authentication
 **Owner:** name, id <br>
-**Other Contributors:** name, id - Assisted with XYZ
+**Other Contributors:** name, id - Assisted with XYZ <br>
 **Dependencies:** N/A<br>
 ### 2. Event Group Management
 **Owner:** name, id<br>
@@ -11,7 +11,7 @@
 - Player Rankings - Requests player info. Player Rankings then returns player Elos, players who have attended a given event in a given event group (ordered by Elo) or a list of players in a given event group (ordered by Elo).
 - User Authentication - Needs to ensure authenticated users can only access allocated resources (eg, private event groups)
 ### 3. Start Gg Integration
-**Owner:** name, id<br>
+**Owner:** Liam Kelly, 22346317<br>
 **Dependencies:**<br>
 - Event Group Management - Receives event URL from Event Group Management, writes data to database (Player info, event info, etc.)
 - Player Rankings - Request recalculations of Elo.
