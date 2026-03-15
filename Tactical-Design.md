@@ -20,3 +20,8 @@
 **Dependencies:**<br>
 - Start Gg Integration - listens for an event from Start Gg Integration (EventImported), Elo for involved players is then recalculated.
 
+
+***
+
+
+# Inter‑service communication (Contracts)
