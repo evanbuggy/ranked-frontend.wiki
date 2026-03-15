@@ -2,6 +2,7 @@
 
 ### 1. User Authentication
 **Owner:** name, id <br>
+**Other Contributors:** name, id - Assisted with XYZ
 **Dependencies:** N/A<br>
 ### 2. Event Group Management
 **Owner:** name, id<br>
