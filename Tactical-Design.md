@@ -21,6 +21,7 @@
 **Dependencies:**<br>
 - Event Group Management - Receives event URL from Event Group Management, writes data to database (Player info, event info, etc.)
 - Player Rankings - Request recalculations of Elo.
+![startggintegration](https://github.com/user-attachments/assets/d82eadfb-525f-471f-b485-4fed8511bb54)
 
 ***
 
@@ -28,8 +29,8 @@
 **Owner:** name, id<br>
 **Dependencies:**<br>
 - Start Gg Integration - listens for an event from Start Gg Integration (EventImported), Elo for involved players is then recalculated.
-
-
+- Events should not be able to be edited once created.
+- 
 ***
 
 
