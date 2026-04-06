@@ -1,10 +1,11 @@
 # Division of Bounded Contexts
 
 ### 1. User Authentication - Generic Subdomain
-**Owner:** name, id <br>
+**Owner:** Evan Buggy, 22348069<br>
 **Other Contributors:** name, id - Assisted with XYZ <br>
 **Dependencies:** N/A<br>
 <img width="auto" height="auto" alt="mermaid-diagram-2026-04-06-234035" src="https://github.com/user-attachments/assets/87eaf13d-771c-4d1e-9d07-d5c08b80875c" />
+Note: User Authorization will be a dedicated domain service for stuff like making sure what members can access what event groups
 
 ***
 
