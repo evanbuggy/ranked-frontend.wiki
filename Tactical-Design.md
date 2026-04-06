@@ -4,6 +4,7 @@
 **Owner:** name, id <br>
 **Other Contributors:** name, id - Assisted with XYZ <br>
 **Dependencies:** N/A<br>
+<img width="auto" height="auto" alt="mermaid-diagram-2026-04-06-234035" src="https://github.com/user-attachments/assets/87eaf13d-771c-4d1e-9d07-d5c08b80875c" />
 
 ***
 
