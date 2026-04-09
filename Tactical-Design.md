@@ -48,5 +48,6 @@ Event Group Management should use the "StartGgApiHandler" and use:<br>
 The String that importEvent returns will either mark the import as a failure with a message, ie. Import failed: (failure message) or as a success, ie. Import complete for (tournament):(event)... has (match count) matches among (entrant count) entrants.<br>
 <br>
 The following events will get published:<br>
-* EventImported(int importId, int eventGroupId, List<ImportedMatch> matches, List<Player> players, StartGgEvent myEvent)<br>
-* ImportFailure(int importId, String reason)<br>
+<br>
+- EventImported(int importId, int eventGroupId, List<ImportedMatch> matches, List<Player> players, StartGgEvent myEvent)<br>
+- ImportFailure(int importId, String reason)<br>
