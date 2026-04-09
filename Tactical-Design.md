@@ -38,3 +38,10 @@ Note: User Authorization will be a dedicated domain service for stuff like makin
 
 
 # Inter‑service communication (Contracts)
+
+### 3. Start Gg Integration
+**Owner:** Liam Kelly, 22346317<br>
+**Communication Method:**<br>
+Event Group Management should use the "StartGgApiHandler" and use:<br>
+- String importEvent(String url, int eventGroupId)<br>
+The String that importEvent returns will either mark the import as a failure with a message, ie. Import failed: (failure message) or as a success, ie. Import complete for (tournament):(event)... has (match count) matches among (entrant count) entrants. 
