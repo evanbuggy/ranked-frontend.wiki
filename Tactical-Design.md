@@ -23,9 +23,8 @@ Note: User Authorization will be a dedicated domain service for stuff like makin
 ### 3. Start Gg Integration - Supporting Subdomain
 **Owner:** Liam Kelly, 22346317<br>
 **Dependencies:**<br>
-- Event Group Management - Receives event URL from Event Group Management, writes data to database (Player info, event info, etc.)
-- Player Rankings - Request recalculations of Elo.
-![startggintegration](https://github.com/user-attachments/assets/d82eadfb-525f-471f-b485-4fed8511bb54)
+- Event Group Management - Receives request to importEvent from Event Group Management (gets a URL & EventGroupId)
+<img width="764" height="821" alt="startGgIntegrationClosedContextUML" src="https://github.com/user-attachments/assets/a4f2d280-90ec-47d3-8d99-253d98da78b5" />
 
 ***
 
