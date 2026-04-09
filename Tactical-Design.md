@@ -24,7 +24,7 @@ Note: User Authorization will be a dedicated domain service for stuff like makin
 **Owner:** Liam Kelly, 22346317<br>
 **Dependencies:**<br>
 - Event Group Management - Receives request to importEvent from Event Group Management (gets a URL & EventGroupId)
-<img width="764" height="821" alt="startGgIntegrationClosedContextUML" src="https://github.com/user-attachments/assets/a4f2d280-90ec-47d3-8d99-253d98da78b5" />
+<img width="797" height="844" alt="startGgIntegrationUml drawio" src="https://github.com/user-attachments/assets/5201b8bf-b751-41e5-acd6-26b94092ea86" />
 
 ***
 
@@ -51,3 +51,5 @@ The following events will get published:<br>
 <br>
 - EventImported(int importId, int eventGroupId, List<ImportedMatch> matches, List<Player> players, StartGgEvent myEvent)<br>
 - ImportFailure(int importId, String reason)<br>
+
+Which will be used by the appropriate services to do their own jobs (eg. head to head scores, player elo, Event Group displays, etc.
