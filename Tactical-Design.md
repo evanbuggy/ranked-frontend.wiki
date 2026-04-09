@@ -44,4 +44,9 @@ Note: User Authorization will be a dedicated domain service for stuff like makin
 **Communication Method:**<br>
 Event Group Management should use the "StartGgApiHandler" and use:<br>
 - String importEvent(String url, int eventGroupId)<br>
-The String that importEvent returns will either mark the import as a failure with a message, ie. Import failed: (failure message) or as a success, ie. Import complete for (tournament):(event)... has (match count) matches among (entrant count) entrants. 
+<br>
+The String that importEvent returns will either mark the import as a failure with a message, ie. Import failed: (failure message) or as a success, ie. Import complete for (tournament):(event)... has (match count) matches among (entrant count) entrants.<br>
+<br>
+The following events will get published:<br>
+- EventImported(int importId, int eventGroupId, List<ImportedMatch> matches, List<Player> players, StartGgEvent myEvent)
+- ImportFailure(int importId, String reason)
